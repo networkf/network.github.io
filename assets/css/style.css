@@ -12,9 +12,17 @@
   --bg:#f4f8f7; --text:#10252d; --muted:#486466; --border:#c5d8d6;
   --card:#e0eeeb; --accent:#0f6b5c; --hover:#9a4a16; --line:#3f7f78;
 }
-.theme-toggle{background:none;border:1px solid var(--border);border-radius:30px;
-  color:var(--muted);font:inherit;font-size:14px;padding:4px 14px;cursor:pointer}
+.theme-toggle{background:none;border:1px solid var(--border);border-radius:50%;
+  color:var(--muted);width:36px;height:36px;padding:0;cursor:pointer;
+  display:inline-flex;align-items:center;justify-content:center}
 .theme-toggle:hover{color:var(--hover);border-color:var(--line)}
+.theme-toggle .icon-moon{display:none}
+:root[data-theme="light"] .theme-toggle .icon-sun{display:none}
+:root[data-theme="light"] .theme-toggle .icon-moon{display:block}
+@media (prefers-color-scheme: light){
+  :root:not([data-theme="dark"]) .theme-toggle .icon-sun{display:none}
+  :root:not([data-theme="dark"]) .theme-toggle .icon-moon{display:block}
+}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);
   font-family:"Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -25,12 +33,9 @@ a:hover{color:var(--hover)}
   display:flex;flex-direction:column;gap:28px}
 .site-header{display:flex;flex-direction:column;gap:6px;
   border-bottom:1px solid var(--border);padding-bottom:24px}
-.site-nav{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+.site-nav{display:flex;justify-content:space-between;align-items:center;gap:16px}
 .site-nav>a{font-weight:700;text-decoration:none}
-.nav-links{display:flex;gap:20px;font-size:15px}
-.nav-links a{text-decoration:none}
 .site-header h1{margin:8px 0 0;font-size:48px;line-height:1.1}
-.tagline{margin:0;color:var(--muted)}
 .content{min-width:0}
 .content img{max-width:100%;height:auto;border-radius:12px}
 .content p{margin:0 0 16px}
@@ -58,10 +63,6 @@ a:hover{color:var(--hover)}
   padding:32px;margin-bottom:28px}
 .index>p:first-of-type::before{display:none}
 .index>p:first-of-type a{font-size:32px;line-height:1.2;font-weight:500}
-.site-footer{border-top:1px solid var(--border);padding-top:24px;
-  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
-  color:var(--muted);font-size:15px}
-.site-footer a{text-decoration:none}
 @media (max-width:600px){
   .wrap{padding:28px 18px 44px}
   .site-header h1{font-size:36px}
