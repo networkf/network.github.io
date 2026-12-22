@@ -8,31 +8,31 @@ date: 2026-12-21T23:59:00+00:00
 
 Network Updated Dec 21, 2026 · 224 updates.
 
-## Nodes come to the front
+<b><font size="5">Nodes come to the front</font></b>
 
 Network's iPhone app was rebuilt around nodes and the Inbox: Home lists nodes, you can join a node by invite code or by being added, schedule a future node start, and see unread threads, Delivered, and Read at a glance. Push alerts now name the sender, group, or node, and sign-in is required. The web app followed: Home nodes, joining by code, Journey threads in the Inbox, and the old Nexus pages renamed People.
 
-## Starlight v1, with local AI
+<b><font size="5">Starlight v1, with local AI</font></b>
 
 Starlight on iOS was prepared for its first App Store release: version 1.0, free daemons you can claim in the app, and a version that works without Network+ using local AI. Standard local models are built in, and Private Models can browse and download models from Hugging Face that your iPhone can actually run, then set one as the default.
 
-## A private Journal, backed up
+<b><font size="5">A private Journal, backed up</font></b>
 
 Notes became the Journal, private and local by default, with entry colors you can see from a long press. iCloud backup joined local and Network cloud backup, and the Journal now restores after a reinstall, colors included. Clearing chat history deletes every daemon chat.
 
-## Daemons that reach you
+<b><font size="5">Daemons that reach you</font></b>
 
 Push alerts now carry the speaking daemon's name and message, and notification settings moved into Daemons. Daemon emoji reactions gained curious and grateful categories, other-daemon Loops are saved even when main-daemon nudges are off, and the daily voice memo became a bedtime story, kept distinct from yesterday's.
 
-## Localhost and shared protocols
+<b><font size="5">Localhost and shared protocols</font></b>
 
 Local AI got its own home: localhost opens on a list of local agents, with a main local agent whose history is posted once a day and can be read back through the Network connector. A new protocols repository holds the shared protocol files.
 
-## Hosting and legal groundwork
+<b><font size="5">Hosting and legal groundwork</font></b>
 
 On the web, Interactive Artifacts joined the Artifacts shelf while Inceptions became daemon-only, the host form was trimmed down, and artifact pages now show the host above the description with a Register button for external links. Signup gained a Network Terms checkbox with the legal text in a popup, a public Support page went live, and the Terms, Privacy Policy, and Disclaimer were updated.
 
-## Bug fixes & improvements
+<b><font size="5">Bug fixes & improvements</font></b>
 
 More fixes and polish across Network and Starlight this week.
 
