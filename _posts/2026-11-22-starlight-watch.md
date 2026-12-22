@@ -6,7 +6,7 @@ date: 2026-11-22T23:59:00+00:00
 
 <b><font size="5">Building Starlight Watch: Your voice, journal, and mind sessions on your wrist</font></b>
 
-Starlight Watch Updated Dec 22, 2026 · 72 updates.
+Dec 22, 2026 <b>·</b> 72 updates
 
 
 Meet Starlight Watch: a voice-first companion for your wrist, built around your named daemon. Speak a thought and it lands in your journal; feel your state shift and a short mind session is one tap away. It is for anyone who thinks out loud, journals in fragments, or wants to settle, focus, or reset in the moment.

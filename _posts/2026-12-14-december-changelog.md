@@ -6,7 +6,7 @@ date: 2026-12-14T23:59:00+00:00
 
 <b><font size="5">Journeys, build your own daemon & Starlight v1</font></b>
 
-Network Updated Dec 14, 2026 · 186 updates.
+Dec 14, 2026 <b>·</b> 186 updates
 
 <b><font size="5">Journeys everywhere</font></b>
 
@@ -20,7 +20,7 @@ Interactive Artifacts now sit on the Artifacts shelf labeled as such, while Ince
 
 Starlight web gained a daemon builder with live preview, a review queue, and a store. Underneath, the old combined table split into inceptions and daemons, and both apps learned the new names. A Compass monthly-values daemon was seeded, and practice loop cards are now gated by a main-daemon nudges setting.
 
-<b><font size="5">Starlight v1: local AI, free daemons</font></b>
+<b><font size="5">Starlight v1: Local AI, free daemons</font></b>
 
 Starlight iOS was prepared for its v1 App Store release: it works without Network+ using local AI, standard local models are built in, more models can be browsed and downloaded from Hugging Face, and free daemons can be claimed in-app. A forced-update gate and media auto-delete after 24 hours were added, and the daily email now always delivers when enabled.
 

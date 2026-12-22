@@ -1,12 +1,12 @@
 ---
 layout: default
-title: "Network web: find a practice for the state you're in"
+title: "Network web: Find a practice for the state you're in"
 date: 2026-10-25T23:59:00+00:00
 ---
 
-<b><font size="5">Network web: find a practice for the state you're in</font></b>
+<b><font size="5">Network web: Find a practice for the state you're in</font></b>
 
-Network web Updated Dec 22, 2026 · 339 updates.
+Dec 22, 2026 <b>·</b> 339 updates
 
 
 Network web is the home of Network on the web: a place to find a practice for the state you are in, post your own, follow what is happening across mind exploration, and meet the people doing the work. It is for anyone curious about their own mind — and for the hosts, teachers, and builders who make things for that curiosity. What began as artifact pages with booking and a wire feed has grown into a full product: discovery, interactive practices, a directory of the field, messaging, journeys, and membership.
@@ -23,7 +23,7 @@ Artifacts are the core offering: guided practices, workshops, and sessions poste
 
 Alongside artifacts sit Inceptions: interactive practices you play rather than read, with their own browse pages, previews, and a place in your Library once acquired, playable in Starlight. Interactive Artifacts live on the artifact shelf, while Inceptions became the daemon side of the catalog, aligned with the Starlight daemon catalog. Network+ membership ties it together: subscribing on the web unlocks the daemon experience in Starlight, and members get a direct path from Network into it.
 
-<b><font size="5">Nexus: a map of mind exploration</font></b>
+<b><font size="5">Nexus: A map of mind exploration</font></b>
 
 Nexus is Network's map of the field. Its Wire is a running feed of what is happening — research, events, organizations, and ideas — organized by kind, with a detail page for every item. Behind it is a directory seeded with well over a thousand nodes: organizations, labs, universities, startups, investors, historical figures, and mind states, each with its wires attached. People pages carry the human side of that directory, and unclaimed nodes have a claim waitlist so the people behind them can take ownership.
 

@@ -6,7 +6,7 @@ date: 2026-12-21T23:59:00+00:00
 
 <b><font size="5">Nodes, Starlight v1 & local AI</font></b>
 
-Network Updated Dec 21, 2026 · 224 updates.
+Dec 21, 2026 <b>·</b> 224 updates
 
 <b><font size="5">Nodes come to the front</font></b>
 

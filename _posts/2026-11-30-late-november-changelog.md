@@ -6,7 +6,7 @@ date: 2026-11-30T23:59:00+00:00
 
 <b><font size="5">Daemon catalog, Network on iOS & Private Mode</font></b>
 
-Network Updated Nov 30, 2026 · 561 updates.
+Nov 30, 2026 <b>·</b> 561 updates
 
 
 <b><font size="5">The daemon catalog takes shape</font></b>
@@ -17,7 +17,7 @@ Starlight's daemon catalog was seeded across dozens of domains — Somni for sle
 
 The Network iOS app started from scratch: Discover with the state box and search, artifact detail, Library, Account, a native Feed with artifacts and Nexus wires, and local AI chat with Private Mode. By month's end it had a settings hub, private models, and the same composer language as Starlight.
 
-<b><font size="5">Network web: homepage, search, and account</font></b>
+<b><font size="5">Network web: Homepage, search, and account</font></b>
 
 The homepage was rebuilt around the state box — a rotating reflection prompt, dictation, cleaner typography, and recommendations that show their duration. Search was separated from state recommendations with simpler categories, artifact management consolidated into Library, and public profiles simplified. Account settings were redesigned and hardened, with two-factor authentication, account data download, and deletion flows.
 
