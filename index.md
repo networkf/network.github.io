@@ -7,6 +7,10 @@ layout: default
 ---
 
 <small>December 22, 2026</small><br>
+[Introducing Network Mac: Network's feed, search and local chat, native on the desktop](/2026/12/22/network-mac.html)
+<br>
+
+<small>December 22, 2026</small><br>
 [Starlight Watch: Your voice, journal, and mind sessions on your wrist](/2026/12/22/starlight-watch.html)
 <br>
 
