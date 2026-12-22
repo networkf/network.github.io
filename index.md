@@ -6,6 +6,10 @@ layout: default
 </head>
 ---
 
+<small>December 22, 2026</small><br>
+[Introducing NetWhisper: Offline dictation, anywhere on your Mac](/2026/12/22/netwhisper.html)
+<br>
+
 <small>December 21, 2026</small><br>
 [Nodes, Starlight v1 & local AI](/2026/12/21/december-changelog.html)
 <br>
