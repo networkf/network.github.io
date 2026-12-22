@@ -7,6 +7,10 @@ layout: default
 ---
 
 <small>December 22, 2026</small><br>
+[Starlight Watch: Your voice, journal, and mind sessions on your wrist](/2026/12/22/starlight-watch.html)
+<br>
+
+<small>December 22, 2026</small><br>
 [Network Watch: A standalone map and glanceable controls for your wrist](/2026/12/22/network-watch.html)
 <br>
 
