@@ -1,6 +1,3 @@
 title: Network Updates
-description: 
-show_downloads: false
-google_analytics:
-theme: jekyll-theme-architect
+description: Shipping new mental states
 plugins: [jekyll-feed]
