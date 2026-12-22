@@ -6,10 +6,6 @@ layout: default
 </head>
 ---
 
-<small>December 22, 2026</small><br>
-[Introducing NetWhisper: Offline dictation, anywhere on your Mac](/2026/12/22/netwhisper.html)
-<br>
-
 <small>December 21, 2026</small><br>
 [Nodes, Starlight v1 & local AI](/2026/12/21/december-changelog.html)
 <br>
@@ -22,12 +18,52 @@ layout: default
 [Daemon catalog, Watch sessions & Network on Mac](/2026/12/07/december-changelog.html)
 <br>
 
+<small>December 2, 2026</small><br>
+[Network Watch: A standalone map and glanceable controls for your wrist](/2026/12/02/network-watch.html)
+<br>
+
+<small>December 1, 2026</small><br>
+[Introducing Network Mac: Network's feed, search and local chat, native on the desktop](/2026/12/01/network-mac.html)
+<br>
+
 <small>November 30, 2026</small><br>
 [Daemon catalog, Network on iOS & Private Mode](/2026/11/30/late-november-changelog.html)
 <br>
 
 <small>November 23, 2026</small><br>
 [Mind apps, Daily Memo & Network+](/2026/11/23/november-update.html)
+<br>
+
+<small>November 23, 2026</small><br>
+[Introducing NetWhisper: Offline dictation, anywhere on your Mac](/2026/11/23/netwhisper.html)
+<br>
+
+<small>November 23, 2026</small><br>
+[Introducing Network iOS: small groups, shared journeys](/2026/11/23/network-ios.html)
+<br>
+
+<small>November 22, 2026</small><br>
+[Starlight Watch: Your voice, journal, and mind sessions on your wrist](/2026/11/22/starlight-watch.html)
+<br>
+
+<small>November 18, 2026</small><br>
+[Introducing Starlight Android: Chat, journal, and private on-device AI](/2026/11/18/starlight-android.html)
+<br>
+
+<small>November 18, 2026</small><br>
+[Introducing Starlight Mac: your daemon, private and native on the desktop](/2026/11/18/starlight-mac.html)
+<br>
+
+<small>November 3, 2026</small><br>
+[Introducing Starlight iOS: a personal daemon for your mind](/2026/11/03/starlight-ios.html)
+<br>
+
+<small>October 31, 2026</small><br>
+[Starlight web: a daemon that knows you and checks in](/2026/10/31/starlight-web.html)
+<br>
+
+<small>October 25, 2026</small><br>
+[Network web: find a practice for the state you're in](/2026/10/25/network-web.html)
 <br>
 
 <small>October 2026</small><br>
