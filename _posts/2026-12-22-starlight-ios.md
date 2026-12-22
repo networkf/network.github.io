@@ -8,6 +8,8 @@ date: 2026-12-22T23:59:00+00:00
 
 Starlight iOS Updated Dec 22, 2026 · 793 updates.
 
+Started November 3, 2026.
+
 Starlight iOS is Network's personal mind app for iPhone: a daemon you talk with, a journal that stays yours, and a library of specialized daemons for particular moments of the day. It is built for people who want an AI companion that knows their context and helps them reflect — not another feed to scroll. It began as a first native slice of daemon chat and grew, update by update, into the app described here.
 
 ## Your daemon, in conversation
