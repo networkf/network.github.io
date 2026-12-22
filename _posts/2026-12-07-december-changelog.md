@@ -1,10 +1,10 @@
 ---
 layout: default
-title: "December changelog: 1–7 December 2026"
+title: "Daemon catalog, Watch sessions & Network on Mac"
 date: 2026-12-07T23:59:00+00:00
 ---
 
-## December changelog: 1–7 December 2026
+## Daemon catalog, Watch sessions & Network on Mac
 
 Network Updated Dec 7, 2026 · 427 updates.
 
