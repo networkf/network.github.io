@@ -12,7 +12,7 @@ Four weeks since the last post here. The work since October 27 has been about ma
 
 Nov 10
 
-### Mind apps: Fall Asleep Faster
+## Mind apps: Fall Asleep Faster
 
 New
 
@@ -23,7 +23,7 @@ https://netxork.com/a/16cd6cdc-ac0b-4592-bfa7-c405efcfb846
 
 Nov 12
 
-### Dream Recall
+## Dream Recall
 
 New
 
@@ -33,7 +33,7 @@ https://netxork.com/a/9fbc2e9d552b40e2887a4
 
 Nov 22
 
-### Daily Memo
+## Daily Memo
 
 New
 
@@ -41,7 +41,7 @@ New
 
 Nov 23
 
-### Network+, Nexus, and what's next
+## Network+, Nexus, and what's next
 
 New
 

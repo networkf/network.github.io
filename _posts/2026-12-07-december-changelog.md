@@ -16,7 +16,7 @@ Network and Starlight web reached production with their main commits. Native app
 
 Dec 1
 
-### Grok cloud path, check-ins, and the Mac apps
+## Grok cloud path, check-ins, and the Mac apps
 
 New
 
@@ -79,7 +79,7 @@ Removed
 
 Dec 2
 
-### Dependency updates, Watch, and Starlight across platforms
+## Dependency updates, Watch, and Starlight across platforms
 
 New
 
@@ -173,7 +173,7 @@ Fixed
 
 Dec 3
 
-### Database security hardening and platform polish
+## Database security hardening and platform polish
 
 New
 
@@ -300,7 +300,7 @@ Removed
 
 Dec 4
 
-### Starlight and iOS at scale: catalog, search, and disclaimers
+## Starlight and iOS at scale: catalog, search, and disclaimers
 
 New
 
@@ -496,7 +496,7 @@ Removed
 
 Dec 5
 
-### iOS settings and voices
+## iOS settings and voices
 
 Improved
 
