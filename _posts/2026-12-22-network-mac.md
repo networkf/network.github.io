@@ -8,6 +8,8 @@ date: 2026-12-22T23:59:00+00:00
 
 Network Mac Updated Dec 22, 2026 · 38 updates.
 
+Started December 1, 2026.
+
 
 Network Mac brings Network to the desktop as a native macOS app. Discover, follow the Feed, search across Network, and chat locally and privately, where you already work.
 
