@@ -7,11 +7,11 @@ layout: default
 ---
 
 <small>December 7, 2026</small><br>
-[December changelog: 1–7 December 2026](/2026/12/07/december-changelog.html)
+[Daemon catalog, Watch sessions & Network on Mac](/2026/12/07/december-changelog.html)
 <br>
 
 <small>November 30, 2026</small><br>
-[Late November changelog: 23–30 November 2026](/2026/11/30/late-november-changelog.html)
+[Daemon catalog, Network on iOS & Private Mode](/2026/11/30/late-november-changelog.html)
 <br>
 
 <small>November 23, 2026</small><br>

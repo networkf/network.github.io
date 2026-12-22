@@ -4,7 +4,7 @@ title: "November update: mind apps, Daily Memo & Network+"
 date: 2026-11-23T21:50:00+03:00
 ---
 
-## November update: mind apps, Daily Memo & Network+
+<b><font size="5">November update: mind apps, Daily Memo & Network+</font></b>
 
 Four weeks since the last post here. The work since October 27 has been about making Network something you use every day, not just read.
 

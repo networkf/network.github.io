@@ -1,10 +1,10 @@
 ---
 layout: default
-title: "Late November changelog: 23–30 November 2026"
+title: "Daemon catalog, Network on iOS & Private Mode"
 date: 2026-11-30T23:59:00+00:00
 ---
 
-## Late November changelog: 23–30 November 2026
+<b><font size="5">Daemon catalog, Network on iOS & Private Mode</font></b>
 
 Network Updated Nov 30, 2026 · 561 updates.
 
