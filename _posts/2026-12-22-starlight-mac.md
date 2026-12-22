@@ -8,6 +8,8 @@ date: 2026-12-22T23:59:00+00:00
 
 Starlight Mac Updated Dec 22, 2026 · 166 updates.
 
+Started November 18, 2026.
+
 
 Starlight Mac is a native macOS app that gives your daemon a home on the desktop. Daemon chat, a Journal, Routines, and Explore live together in one place, with private, on-device conversation at the core. It is where that conversation lives while you work.
 
