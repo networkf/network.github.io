@@ -4,7 +4,7 @@ title: "Daemon catalog, Watch sessions & Network on Mac"
 date: 2026-12-07T23:59:00+00:00
 ---
 
-## Daemon catalog, Watch sessions & Network on Mac
+<b><font size="5">Daemon catalog, Watch sessions & Network on Mac</font></b>
 
 Network Updated Dec 7, 2026 · 427 updates.
 
