@@ -21,17 +21,18 @@
   border-radius:50%;background:var(--accent);z-index:0;
   box-shadow:0 1px 4px rgba(0,0,0,.35),inset 0 0 0 1px rgba(0,0,0,.15);
   transform:translateX(32px);transition:transform .25s ease,background .25s ease}
-.theme-toggle svg{position:absolute;top:50%;transform:translateY(-50%);z-index:1;
-  transition:color .25s ease,opacity .25s ease}
-.theme-toggle .icon-sun{left:7px;color:var(--muted);opacity:.55}
-.theme-toggle .icon-moon{right:7px;color:var(--bg)}
+.theme-toggle .toggle-knob svg{position:absolute;top:50%;left:50%;
+  transform:translate(-50%,-50%);color:var(--bg);
+  transition:opacity .25s ease}
+.theme-toggle .icon-sun{opacity:0}
+.theme-toggle .icon-moon{opacity:1}
 :root[data-theme="light"] .theme-toggle .toggle-knob{transform:translateX(0)}
-:root[data-theme="light"] .theme-toggle .icon-sun{color:var(--bg);opacity:1}
-:root[data-theme="light"] .theme-toggle .icon-moon{color:var(--muted);opacity:.55}
+:root[data-theme="light"] .theme-toggle .icon-sun{opacity:1}
+:root[data-theme="light"] .theme-toggle .icon-moon{opacity:0}
 @media (prefers-color-scheme: light){
   :root:not([data-theme="dark"]) .theme-toggle .toggle-knob{transform:translateX(0)}
-  :root:not([data-theme="dark"]) .theme-toggle .icon-sun{color:var(--bg);opacity:1}
-  :root:not([data-theme="dark"]) .theme-toggle .icon-moon{color:var(--muted);opacity:.55}
+  :root:not([data-theme="dark"]) .theme-toggle .icon-sun{opacity:1}
+  :root:not([data-theme="dark"]) .theme-toggle .icon-moon{opacity:0}
 }
 @media (prefers-reduced-motion: reduce){
   .theme-toggle,.theme-toggle .toggle-knob,.theme-toggle svg{transition:none}
