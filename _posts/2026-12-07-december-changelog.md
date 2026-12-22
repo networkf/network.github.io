@@ -10,7 +10,6 @@ Network Updated Dec 7, 2026 · 427 updates.
 
 This post covers 1–7 December 2026, after the [late November changelog](https://network.com.de/2026/11/30/late-november-changelog.html), across all netxork repositories. Unmerged work is left out.
 
-Network and Starlight web reached production with their main commits. Native apps, NetWhisper, and Starlight server changes without deployment proof are on main, not verified shipped — marked once per area below, and on individual Starlight web items where it applies.
 
 ## A much larger daemon catalog
 
@@ -69,10 +68,10 @@ More fixes and polish across Network and Starlight this week.
 - Starlight web
 
   - Shared main-daemon emoji reaction contract (Starlight #317)
-  - Fix Grok cloud daemon path (chat / inception / checkin) (Starlight #313) — on main, not verified shipped
-  - Fix daily check-in Grok default + clearer model errors (Starlight #314) — on main, not verified shipped
+  - Fix Grok cloud daemon path (chat / inception / checkin) (Starlight #313)
+  - Fix daily check-in Grok default + clearer model errors (Starlight #314)
   - Unblock CI: ship esbuild and fix Node test suite (Starlight #315)
-  - Fix inception daemon chat 500s (stale Cerebras / Grok path) (Starlight #316) — on main, not verified shipped
+  - Fix inception daemon chat 500s (stale Cerebras / Grok path) (Starlight #316)
   - Bump @types/react from 19.3.0 to 19.3.3 (Starlight #318)
   - Bump emoji-picker-element from 1.29.1 to 1.30.0 (Starlight #319)
   - Bump vite from 8.3.8 to 8.4.0 (Starlight #320)
@@ -83,19 +82,19 @@ More fixes and polish across Network and Starlight this week.
   - NET-572: Contextual primary daemon emoji reactions (Starlight #325)
   - NET-573: expand Personalization greeting languages SoT (Starlight #326)
   - NET-574: inject Personalization style into composeSystemPrompt (Starlight #327)
-  - NET-575: inject Personalization into inception daemon chat (Starlight #328) — on main, not verified shipped
+  - NET-575: inject Personalization into inception daemon chat (Starlight #328)
   - NET-579: Stamp Identity/Memory block created_at and updated_at (Starlight #330)
   - NET-591: inception-chat mirror for on-device other-daemon turns (Starlight #331)
   - AIN-485: owned-as-active Loop enable sync (all other daemons) (Starlight #332)
   - NET-596: only daemon-mode Inceptions get daily Loops (Starlight #333)
   - Keep greeting-prefixed daemon bubbles as one paragraph (Starlight #334)
   - Daemon nudges default off; gate main + other sends (Starlight #335)
-  - Randomize main check-in timing; skip while unreplied (Starlight #337) — on main, not verified shipped
+  - Randomize main check-in timing; skip while unreplied (Starlight #337)
   - Open other-daemon Loop taps on the existing mind_app_messages thread (Starlight #338)
   - Daily email second paragraph is a suggestion, not a question (Starlight #339)
   - Continuity and light counter-loops in throughout check-ins (Starlight #340)
   - Activate Routines Daily memo (voice_checkin) delivery (Starlight #341)
-  - Unify check-in planner across email, in-app, and voice (Starlight #342) — on main, not verified shipped
+  - Unify check-in planner across email, in-app, and voice (Starlight #342)
   - Light presence for throughout check-ins (Starlight #343)
   - NET-753: Counter-loops that stick across the week (Starlight #344)
   - NET-754: Deeper presence without obligation (Starlight #345)
@@ -170,7 +169,7 @@ More fixes and polish across Network and Starlight this week.
   - NET-979: raise daily memo spoken band to ~30–45s (Starlight #417)
   - NET-933: rename web Daemons surface; fix Inceptions Player copy (Starlight #414)
 
-- Starlight iOS — on main, not verified shipped
+- Starlight iOS
 
   - Show real check-in text only — no morning preview nudge (Starlight iOS #541)
   - Voice memo bubble: play control only (no transcript) (Starlight iOS #543)
@@ -341,7 +340,7 @@ More fixes and polish across Network and Starlight this week.
   - NET-990: Fix Apple voices download path to Read & Speak (Starlight iOS #707)
   - NET-998: Remove Inceptions settings bottom Disclaimer (Starlight iOS #706)
 
-- Starlight Mac — on main, not verified shipped
+- Starlight Mac
 
   - Add Find in chat chrome bubble matching iOS (Starlight Mac #126)
   - Reduce Private Mode header top whitespace (Starlight Mac #125)
@@ -387,7 +386,7 @@ More fixes and polish across Network and Starlight this week.
   - NET-938: Inceptions disclaimer copy parity on Mac (Starlight Mac #167)
   - NET-934: rename Mac Daemons surface; fix Inceptions Player copy (Starlight Mac #163)
 
-- Network Mac — on main, not verified shipped
+- Network Mac
 
   - NET-533: Port the Network App from iOS to macOS (Network Mac #1)
   - NET-533: Rename module to NetworkMac (Network Mac #2)
@@ -428,7 +427,7 @@ More fixes and polish across Network and Starlight this week.
   - NET-562: Fix LocalChatView pinLatest Sendable concurrency warnings (Network Mac #32)
   - NET-894: Add weekly script-check Actions workflow (Network Mac #38)
 
-- Starlight Watch — on main, not verified shipped
+- Starlight Watch
 
   - NET-610: Add Open soft-expand mind session (Starlight Watch #44)
   - NET-611: Add Fog soft mist-lift mind session (Starlight Watch #45)
@@ -469,7 +468,7 @@ More fixes and polish across Network and Starlight this week.
   - NET-875 Watch mind time-aware browse order (Starlight Watch #71)
   - NET-893: Consolidate per-PR script checks into weekly workflow (Starlight Watch #72)
 
-- Network Watch — on main, not verified shipped
+- Network Watch
 
   - NET-609: Network Watch v1 standalone terrain map (Network Watch #1)
   - NET-615: Control Center–style action tile page (Network Watch #2)
@@ -481,12 +480,12 @@ More fixes and polish across Network and Starlight this week.
   - Watch app icon N mark (Network Watch #9)
   - NET-634: remove WKWatchOnly for standalone Watch install (Network Watch #3)
 
-- Network iOS — on main, not verified shipped
+- Network iOS
 
   - Split DiscoverView into search, chips, dictation, list chrome (NET-794) (Network iOS #85)
   - NET-895: weekly portable verify; keep Xcode build on PR (Network iOS #86)
 
-- Starlight Android — on main, not verified shipped
+- Starlight Android
 
   - Bump actions/checkout from 4 to 7 (Starlight Android #51)
   - Bump org.jetbrains.kotlin.plugin.compose from 2.0.21 to 2.4.21 (Starlight Android #52)
@@ -494,6 +493,6 @@ More fixes and polish across Network and Starlight this week.
   - Bump org.jetbrains.kotlin.android from 2.0.21 to 2.4.21 (Starlight Android #54)
   - NET-935: Android Daemons vs Inceptions naming map (Starlight Android #55)
 
-- NetWhisper — on main, not verified shipped
+- NetWhisper
 
   - Avoid opening System Settings behind Accessibility permission prompt (NetWhisper #42)
