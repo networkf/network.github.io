@@ -8,7 +8,7 @@ date: 2026-11-30T23:59:00+00:00
 
 Network Updated Nov 30, 2026 · 561 updates.
 
-This post covers 23–30 November 2026, after the [23 November update](https://network.com.de/2026/11/23/november-update.html). Unmerged work is left out.
+This post covers 23–30 November 2026, after the [23 November update](https://network.com.de/2026/11/23/november-update.html).
 
 ## The daemon catalog takes shape
 
