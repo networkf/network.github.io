@@ -6,14 +6,6 @@ layout: default
 </head>
 ---
 
-<small>December 21, 2026</small><br>
-[Nodes, Starlight v1 & local AI](/2026/12/21/december-changelog.html)
-<br>
-
-<small>December 14, 2026</small><br>
-[Journeys, build your own daemon & Starlight v1](/2026/12/14/december-changelog.html)
-<br>
-
 <small>December 7, 2026</small><br>
 [Daemon catalog, Watch sessions & Network on Mac](/2026/12/07/december-changelog.html)
 <br>
