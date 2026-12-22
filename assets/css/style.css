@@ -82,3 +82,7 @@ a:hover{color:var(--hover)}
   .index>p:first-of-type{padding:24px}
   .index>p:first-of-type a{font-size:26px}
 }
+
+.nav-actions{display:flex;align-items:center;gap:14px}
+.nav-logo{display:inline-flex;align-items:center}
+.nav-logo img{width:26px;height:26px;display:block;border-radius:6px}
