@@ -8,7 +8,6 @@ date: 2026-12-07T23:59:00+00:00
 
 Network Updated Dec 7, 2026 · 427 updates.
 
-This post covers 1–7 December 2026, after the [late November changelog](https://network.com.de/2026/11/30/late-november-changelog.html).
 
 ## A much larger daemon catalog
 
