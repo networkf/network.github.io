@@ -8,6 +8,8 @@ date: 2026-12-22T23:59:00+00:00
 
 Network iOS Updated Dec 22, 2026 · 224 updates.
 
+Started November 23, 2026.
+
 Network iOS is the iPhone app for Network, the community around exploring the mind. It is built for people who want to do that exploring together: find a small group, join it, and talk with the people in it. The app began as a native window onto Network's catalog and grew into something more social — Home, Nodes, Inbox, and Settings.
 
 ## From catalog to community
