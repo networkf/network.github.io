@@ -1,12 +1,12 @@
 ---
 layout: default
-title: "Building Starlight Mac: your daemon, private and native on the desktop"
+title: "Building Starlight Mac: Your daemon, private and native on the desktop"
 date: 2026-11-18T23:59:00+00:00
 ---
 
-<b><font size="5">Building Starlight Mac: your daemon, private and native on the desktop</font></b>
+<b><font size="5">Building Starlight Mac: Your daemon, private and native on the desktop</font></b>
 
-Starlight Mac Updated Dec 22, 2026 · 166 updates.
+Dec 22, 2026 <b>·</b> 166 updates
 
 
 

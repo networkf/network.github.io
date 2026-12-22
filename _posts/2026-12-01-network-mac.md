@@ -6,7 +6,7 @@ date: 2026-12-01T23:59:00+00:00
 
 <b><font size="5">Building Network Mac: Network's feed, search and local chat, native on the desktop</font></b>
 
-Network Mac Updated Dec 22, 2026 · 38 updates.
+Dec 22, 2026 <b>·</b> 38 updates
 
 
 

@@ -6,7 +6,7 @@ date: 2026-11-18T23:59:00+00:00
 
 <b><font size="5">Building Starlight Android: Chat, journal, and private on-device AI</font></b>
 
-Starlight Android Updated Dec 22, 2026 · 55 updates.
+Dec 22, 2026 <b>·</b> 55 updates
 
 
 Meet Starlight on Android: a native home for chat, journaling, Daemons, and the Network feed, built for people who want that space in their pocket without giving up privacy. It brings the core Starlight experience to Android, then goes further with an ephemeral Private Mode and AI that can run on the device itself. This is Starlight shaped for Android — personal when you want it to be, private when you need it to be.

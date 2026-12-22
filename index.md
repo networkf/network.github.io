@@ -39,7 +39,7 @@ layout: default
 <br>
 
 <small>November 23, 2026</small><br>
-[Building Network iOS: small groups, shared journeys](/2026/11/23/network-ios.html)
+[Building Network iOS: Small groups, shared journeys](/2026/11/23/network-ios.html)
 <br>
 
 <small>November 22, 2026</small><br>
@@ -51,19 +51,19 @@ layout: default
 <br>
 
 <small>November 18, 2026</small><br>
-[Building Starlight Mac: your daemon, private and native on the desktop](/2026/11/18/starlight-mac.html)
+[Building Starlight Mac: Your daemon, private and native on the desktop](/2026/11/18/starlight-mac.html)
 <br>
 
 <small>November 3, 2026</small><br>
-[Building Starlight iOS: a personal daemon for your mind](/2026/11/03/starlight-ios.html)
+[Building Starlight iOS: A personal daemon for your mind](/2026/11/03/starlight-ios.html)
 <br>
 
 <small>October 31, 2026</small><br>
-[Starlight web: a daemon that knows you and checks in](/2026/10/31/starlight-web.html)
+[Starlight web: A daemon that knows you and checks in](/2026/10/31/starlight-web.html)
 <br>
 
 <small>October 25, 2026</small><br>
-[Network web: find a practice for the state you're in](/2026/10/25/network-web.html)
+[Network web: Find a practice for the state you're in](/2026/10/25/network-web.html)
 <br>
 
 <small>October 2026</small><br>

@@ -6,7 +6,7 @@ date: 2026-12-02T23:59:00+00:00
 
 <b><font size="5">Building Network Watch: A standalone map and glanceable controls for your wrist</font></b>
 
-Network Watch Updated Dec 22, 2026 · 11 updates.
+Dec 22, 2026 <b>·</b> 11 updates
 
 
 Meet Network Watch: a standalone app for the wrist, built around a terrain map. At a glance it answers where you are and what is coming next, with control tiles alongside — and it stands on its own, watch-only, rather than riding along with a phone app.
