@@ -89,7 +89,7 @@ a:hover{color:var(--hover)}
   .index>p:first-of-type a{font-size:26px}
 }
 
-.nav-actions{display:flex;align-items:center;gap:14px}
+.nav-actions{display:flex;align-items:center;gap:28px}
 .nav-logo{display:inline-flex;align-items:center;color:var(--text);text-decoration:none}
 .nav-logo:hover{color:var(--hover)}
 .nav-logo svg{display:block}
