@@ -18,10 +18,6 @@ layout: default
 [November update: mind apps, Daily Memo & Network+](/2026/11/23/november-update.html)
 <br>
 
-<small>October 27, 2026</small><br>
-[Network's First 10 Practices](/2026/10/27/first-10-practices.html)
-<br>
-
 <small>October 2026</small><br>
 [Network v1.0: Nexus & Wire](/network10)
 <br>
