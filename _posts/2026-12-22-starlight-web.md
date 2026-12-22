@@ -8,6 +8,8 @@ date: 2026-12-22T23:59:00+00:00
 
 Starlight web Updated Dec 22, 2026 · 419 updates.
 
+Started October 31, 2026.
+
 Starlight web is the web home of your daemon: a personal companion you talk with in chat, keep a journal beside, and hear from through gentle daily check-ins. It is for anyone who wants a steadier relationship with their own mind — sleep, dreams, focus, feelings, and the small decisions of a day — with a presence that remembers what matters to you. What began as a simple app shell with sign-in and chat has grown into a catalog of specialized daemons, a daily rhythm across email, voice, and in-app messages, and a builder for making daemons of your own.
 
 ## Meet your daemon
