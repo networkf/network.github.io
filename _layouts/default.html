@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if page.title %}{{ page.title }} · {% endif %}Network Updates</title>
-<meta name="description" content="Network Updates — shipping new mental states.">
+<meta name="description" content="Network Updates">
 <link rel="icon" type="image/x-icon" href="/favicon.ico">
 <link rel="icon" type="image/png" href="/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,28 +18,15 @@
 <header class="site-header">
 <nav class="site-nav">
 <a href="/">Network</a>
-<span class="nav-links">
-<a href="https://netxork.com">netxork.com</a>
-<a href="https://fund.netxork.com">Fund the Network</a>
-<button class="theme-toggle" type="button" aria-label="Toggle light or dark mode" onclick="var d=document.documentElement,c=d.dataset.theme||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'),n=c==='light'?'dark':'light';d.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}">Light / Dark</button>
-</span>
+<button class="theme-toggle" type="button" aria-label="Toggle light or dark mode" title="Toggle light or dark mode" onclick="var d=document.documentElement,c=d.dataset.theme||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'),n=c==='light'?'dark':'light';d.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}"><svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg><svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
 </nav>
 {% if page.url == "/" %}
 <h1>Network Updates</h1>
-<p class="tagline">Shipping new mental states</p>
 {% endif %}
 </header>
 <main class="content{% if page.url == '/' %} index{% endif %}">
 {{ content }}
 </main>
-<footer class="site-footer">
-<a href="/">Network Updates</a>
-<span>
-<a href="https://netxork.com">netxork.com</a> ·
-<a href="https://fund.netxork.com">Fund the Network</a>
-<button class="theme-toggle" type="button" aria-label="Toggle light or dark mode" onclick="var d=document.documentElement,c=d.dataset.theme||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'),n=c==='light'?'dark':'light';d.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}">Light / Dark</button>
-</span>
-</footer>
 </div>
 </body>
 </html>
