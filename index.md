@@ -7,6 +7,10 @@ layout: default
 ---
 
 <small>December 22, 2026</small><br>
+[Introducing Starlight iOS: a personal daemon for your mind](/2026/12/22/starlight-ios.html)
+<br>
+
+<small>December 22, 2026</small><br>
 [Introducing Network iOS: small groups, shared journeys](/2026/12/22/network-ios.html)
 <br>
 
