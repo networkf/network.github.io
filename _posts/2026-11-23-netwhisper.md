@@ -1,12 +1,13 @@
 ---
 layout: default
 title: "Introducing NetWhisper: Offline dictation, anywhere on your Mac"
-date: 2026-12-22T23:59:00+00:00
+date: 2026-11-23T23:59:00+00:00
 ---
 
 <b><font size="5">Introducing NetWhisper: Offline dictation, anywhere on your Mac</font></b>
 
 NetWhisper Updated Dec 22, 2026 · 42 updates.
+
 
 Meet NetWhisper, offline dictation for macOS that works wherever you type. Press the shortcut, speak, and your words land in the field you were already in — no switching apps to transcribe, and no network needed for the dictation itself. It is for anyone who thinks faster out loud than at the keyboard, and wants speaking to feel as simple as typing.
 
