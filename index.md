@@ -15,7 +15,7 @@ layout: default
 <br>
 
 <small>November 23, 2026</small><br>
-[November update: mind apps, Daily Memo & Network+](/2026/11/23/november-update.html)
+[Mind apps, Daily Memo & Network+](/2026/11/23/november-update.html)
 <br>
 
 <small>October 2026</small><br>
