@@ -7,6 +7,10 @@ layout: default
 ---
 
 <small>December 22, 2026</small><br>
+[Starlight web: a daemon that knows you and checks in](/2026/12/22/starlight-web.html)
+<br>
+
+<small>December 22, 2026</small><br>
 [Introducing Starlight iOS: a personal daemon for your mind](/2026/12/22/starlight-ios.html)
 <br>
 
