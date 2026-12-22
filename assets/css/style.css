@@ -60,6 +60,8 @@ a:hover{color:var(--hover)}
 .content h3{color:var(--title);font-size:21px;margin:26px 0 8px}
 .content font[size="5"]{color:var(--title);font-size:28px;line-height:1.25}
 .content>p:first-child font[size="5"]{font-size:40px;line-height:1.15}
+/* Gap below the date / update-count line before the first section */
+.content:not(.index)>p:nth-child(2){margin-bottom:40px}
 .content hr{border:0;border-top:1px solid var(--border);margin:32px 0}
 .content blockquote{margin:0 0 16px;padding:4px 0 4px 18px;
   border-left:2px solid var(--line);color:var(--muted)}
