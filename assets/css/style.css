@@ -5,12 +5,12 @@
 @media (prefers-color-scheme: light){
   :root:not([data-theme="dark"]){
     --bg:#f4f8f7; --text:#10252d; --muted:#486466; --border:#c5d8d6;
-    --card:#e0eeeb; --title:#0a0a0a; --accent:#0f6b5c; --hover:#9a4a16; --line:#3f7f78;
+    --card:#e0eeeb; --title:#0a0a0a; --accent:#0f6b5c; --hover:#c75b12; --line:#3f7f78;
   }
 }
 :root[data-theme="light"]{
   --bg:#f4f8f7; --text:#10252d; --muted:#486466; --border:#c5d8d6;
-  --card:#e0eeeb; --title:#0a0a0a; --accent:#0f6b5c; --hover:#9a4a16; --line:#3f7f78;
+  --card:#e0eeeb; --title:#0a0a0a; --accent:#0f6b5c; --hover:#c75b12; --line:#3f7f78;
 }
 .theme-toggle{position:relative;background:var(--card);border:1px solid var(--border);
   border-radius:999px;width:64px;height:32px;padding:0;cursor:pointer;flex:none;
@@ -39,8 +39,9 @@
 }
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--text);
-  font-family:"Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
-  font-size:17px;line-height:1.55}
+  font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  font-size:16px;line-height:1.6;letter-spacing:-0.01em}
 a{color:var(--accent)}
 a:hover{color:var(--hover)}
 .wrap{max-width:820px;margin:0 auto;padding:40px 24px 56px;
@@ -48,18 +49,20 @@ a:hover{color:var(--hover)}
 .site-header{display:flex;flex-direction:column;gap:6px;
   border-bottom:1px solid var(--border);padding-bottom:24px}
 .site-nav{display:flex;justify-content:space-between;align-items:center;gap:16px}
-.site-nav>a{font-weight:700;text-decoration:none;color:var(--title)}
-.site-header h1{margin:8px 0 0;font-size:48px;line-height:1.1;color:var(--title)}
+.site-nav>a{font-weight:600;letter-spacing:-0.02em;text-decoration:none;color:var(--title)}
+.site-header h1{margin:8px 0 0;font-size:44px;line-height:1.1;font-weight:600;letter-spacing:-0.03em;color:var(--title)}
 .content{min-width:0}
 .content img{max-width:100%;height:auto;border-radius:12px}
 .content p{margin:0 0 16px}
 .content ul,.content ol{margin:0 0 16px;padding-left:22px}
 .content li{margin-bottom:6px}
-.content h1{color:var(--title);font-size:40px;line-height:1.15;margin:0 0 16px}
-.content h2{color:var(--title);font-size:28px;line-height:1.25;margin:32px 0 10px}
-.content h3{color:var(--title);font-size:21px;margin:26px 0 8px}
-.content font[size="5"]{color:var(--title);font-size:28px;line-height:1.25}
-.content>p:first-child font[size="5"]{font-size:40px;line-height:1.15}
+.content h1{color:var(--title);font-size:38px;line-height:1.15;font-weight:600;letter-spacing:-0.025em;margin:0 0 16px}
+.content h2{color:var(--title);font-size:26px;line-height:1.25;font-weight:600;letter-spacing:-0.02em;margin:32px 0 10px}
+.content h3{color:var(--title);font-size:20px;font-weight:600;letter-spacing:-0.015em;margin:26px 0 8px}
+.content font[size="5"]{color:var(--title);font-size:26px;line-height:1.25;font-weight:600;letter-spacing:-0.02em}
+.content>p:first-child font[size="5"]{font-size:38px;line-height:1.15;letter-spacing:-0.025em}
+/* Gap below the date / update-count line before the first section */
+.content:not(.index)>p:nth-child(2){margin-bottom:40px}
 .content hr{border:0;border-top:1px solid var(--border);margin:32px 0}
 .content blockquote{margin:0 0 16px;padding:4px 0 4px 18px;
   border-left:2px solid var(--line);color:var(--muted)}
@@ -72,12 +75,12 @@ a:hover{color:var(--hover)}
 .index>p::before{content:"";position:absolute;left:-7px;top:9px;
   width:12px;height:12px;border-radius:6px;background:var(--accent)}
 .index>p small{color:var(--muted);font-size:15px}
-.index>p a{text-decoration:none;font-size:19px;line-height:1.35;color:var(--title)}
-.index>p a:hover{color:var(--accent)}
+.index>p a{text-decoration:none;font-size:18px;line-height:1.35;font-weight:500;letter-spacing:-0.015em;color:var(--title)}
+.index>p a:hover{color:var(--hover)}
 .index>p:first-of-type{background:var(--card);border-left:0;border-radius:20px;
   padding:32px;margin-bottom:28px}
 .index>p:first-of-type::before{display:none}
-.index>p:first-of-type a{font-size:32px;line-height:1.2;font-weight:500}
+.index>p:first-of-type a{font-size:30px;line-height:1.2;font-weight:600;letter-spacing:-0.025em}
 @media (max-width:600px){
   .wrap{padding:28px 18px 44px}
   .site-header h1{font-size:36px}
@@ -88,5 +91,5 @@ a:hover{color:var(--hover)}
 
 .nav-actions{display:flex;align-items:center;gap:14px}
 .nav-logo{display:inline-flex;align-items:center;color:var(--text);text-decoration:none}
-.nav-logo:hover{color:var(--accent)}
+.nav-logo:hover{color:var(--hover)}
 .nav-logo svg{display:block}
