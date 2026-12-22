@@ -6,7 +6,7 @@ date: 2026-11-30T23:59:00+00:00
 
 <b><font size="5">Daemon catalog, Network on iOS & Private Mode</font></b>
 
-Network Updated Nov 30, 2026 · 561 updates.
+Nov 30, 2026 <b>·</b> 561 updates
 
 
 <b><font size="5">The daemon catalog takes shape</font></b>

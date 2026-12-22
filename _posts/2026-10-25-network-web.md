@@ -6,7 +6,7 @@ date: 2026-10-25T23:59:00+00:00
 
 <b><font size="5">Network web: find a practice for the state you're in</font></b>
 
-Network web Updated Dec 22, 2026 · 339 updates.
+Dec 22, 2026 <b>·</b> 339 updates
 
 
 Network web is the home of Network on the web: a place to find a practice for the state you are in, post your own, follow what is happening across mind exploration, and meet the people doing the work. It is for anyone curious about their own mind — and for the hosts, teachers, and builders who make things for that curiosity. What began as artifact pages with booking and a wire feed has grown into a full product: discovery, interactive practices, a directory of the field, messaging, journeys, and membership.

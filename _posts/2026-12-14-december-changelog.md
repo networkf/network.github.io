@@ -6,7 +6,7 @@ date: 2026-12-14T23:59:00+00:00
 
 <b><font size="5">Journeys, build your own daemon & Starlight v1</font></b>
 
-Network Updated Dec 14, 2026 · 186 updates.
+Dec 14, 2026 <b>·</b> 186 updates
 
 <b><font size="5">Journeys everywhere</font></b>
 
