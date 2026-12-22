@@ -16,7 +16,7 @@ Network and Starlight web reached production with the 30 November main commits. 
 
 Nov 23
 
-### Watch pairing, NetWhisper, and Daily Memo
+## Watch pairing, NetWhisper, and Daily Memo
 
 New
 
@@ -62,7 +62,7 @@ Removed
 
 Nov 24
 
-### Network search, Library, and Lucy coaching
+## Network search, Library, and Lucy coaching
 
 New
 
@@ -229,7 +229,7 @@ Removed
 
 Nov 25
 
-### Network homepage and Starlight apps
+## Network homepage and Starlight apps
 
 New
 
@@ -441,7 +441,7 @@ Removed
 
 Nov 26
 
-### Starlight daemons and coach paths
+## Starlight daemons and coach paths
 
 New
 
@@ -586,7 +586,7 @@ Fixed
 
 Nov 28
 
-### Daily email prompt
+## Daily email prompt
 
 Improved
 
@@ -594,7 +594,7 @@ Improved
 
 Nov 30
 
-### Voice memos, check-ins, and Network iOS
+## Voice memos, check-ins, and Network iOS
 
 Improved
 
