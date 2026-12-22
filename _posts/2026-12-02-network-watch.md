@@ -1,10 +1,10 @@
 ---
 layout: default
-title: "Network Watch: A standalone map and glanceable controls for your wrist"
+title: "Building Network Watch: A standalone map and glanceable controls for your wrist"
 date: 2026-12-02T23:59:00+00:00
 ---
 
-<b><font size="5">Network Watch: A standalone map and glanceable controls for your wrist</font></b>
+<b><font size="5">Building Network Watch: A standalone map and glanceable controls for your wrist</font></b>
 
 Network Watch Updated Dec 22, 2026 · 11 updates.
 

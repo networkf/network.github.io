@@ -1,10 +1,10 @@
 ---
 layout: default
-title: "Introducing Starlight Android: Chat, journal, and private on-device AI"
+title: "Building Starlight Android: Chat, journal, and private on-device AI"
 date: 2026-11-18T23:59:00+00:00
 ---
 
-<b><font size="5">Introducing Starlight Android: Chat, journal, and private on-device AI</font></b>
+<b><font size="5">Building Starlight Android: Chat, journal, and private on-device AI</font></b>
 
 Starlight Android Updated Dec 22, 2026 · 55 updates.
 

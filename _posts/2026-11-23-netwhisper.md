@@ -1,10 +1,10 @@
 ---
 layout: default
-title: "Introducing NetWhisper: Offline dictation, anywhere on your Mac"
+title: "Building NetWhisper: Offline dictation, anywhere on your Mac"
 date: 2026-11-23T23:59:00+00:00
 ---
 
-<b><font size="5">Introducing NetWhisper: Offline dictation, anywhere on your Mac</font></b>
+<b><font size="5">Building NetWhisper: Offline dictation, anywhere on your Mac</font></b>
 
 NetWhisper Updated Dec 22, 2026 · 42 updates.
 

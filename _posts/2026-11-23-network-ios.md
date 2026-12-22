@@ -1,10 +1,10 @@
 ---
 layout: default
-title: "Introducing Network iOS: small groups, shared journeys"
+title: "Building Network iOS: small groups, shared journeys"
 date: 2026-11-23T23:59:00+00:00
 ---
 
-<b><font size="5">Introducing Network iOS: small groups, shared journeys</font></b>
+<b><font size="5">Building Network iOS: small groups, shared journeys</font></b>
 
 Network iOS Updated Dec 22, 2026 · 224 updates.
 
