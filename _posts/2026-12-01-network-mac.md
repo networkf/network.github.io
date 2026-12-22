@@ -1,10 +1,10 @@
 ---
 layout: default
-title: "Introducing Network Mac: Network's feed, search and local chat, native on the desktop"
+title: "Building Network Mac: Network's feed, search and local chat, native on the desktop"
 date: 2026-12-01T23:59:00+00:00
 ---
 
-<b><font size="5">Introducing Network Mac: Network's feed, search and local chat, native on the desktop</font></b>
+<b><font size="5">Building Network Mac: Network's feed, search and local chat, native on the desktop</font></b>
 
 Network Mac Updated Dec 22, 2026 · 38 updates.
 

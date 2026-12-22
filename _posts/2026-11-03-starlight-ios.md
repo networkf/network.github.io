@@ -1,10 +1,10 @@
 ---
 layout: default
-title: "Introducing Starlight iOS: a personal daemon for your mind"
+title: "Building Starlight iOS: a personal daemon for your mind"
 date: 2026-11-03T23:59:00+00:00
 ---
 
-<b><font size="5">Introducing Starlight iOS: a personal daemon for your mind</font></b>
+<b><font size="5">Building Starlight iOS: a personal daemon for your mind</font></b>
 
 Starlight iOS Updated Dec 22, 2026 · 793 updates.
 

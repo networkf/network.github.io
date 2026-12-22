@@ -1,10 +1,10 @@
 ---
 layout: default
-title: "Starlight Watch: Your voice, journal, and mind sessions on your wrist"
+title: "Building Starlight Watch: Your voice, journal, and mind sessions on your wrist"
 date: 2026-11-22T23:59:00+00:00
 ---
 
-<b><font size="5">Starlight Watch: Your voice, journal, and mind sessions on your wrist</font></b>
+<b><font size="5">Building Starlight Watch: Your voice, journal, and mind sessions on your wrist</font></b>
 
 Starlight Watch Updated Dec 22, 2026 · 72 updates.
 
